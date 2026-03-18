@@ -1,0 +1,114 @@
+path:
+  video_input_folder: ./data/input/video
+  frame_output_folder: ./data/output/frame_video
+  score_output_visual: ./data/output/score_frame_visual.csv
+
+  audio_folder: ./data/input/audio
+  chart_folder: ./data/output/chart_feature_audio
+  score_output_voice: ./data/output/score_voice.csv
+
+  font_path: ./models/arial.ttf
+
+webcam:
+  duration: 64
+  frame_width: 1920
+  frame_height: 1080
+  fps: 30
+  sample_rate: 48000
+  channels: 2
+  bit_depth: 2
+
+  video_filename: video.mp4
+  audio_filename: audio.wav
+
+
+yolo:
+  model_path: ./models/yolov12s-face.pt
+
+headpose:
+  model_path: ./models/face_landmarker.task
+  num_faces: 1
+  min_face_detection_confidence: 0.5
+  min_face_presence_confidence: 0.5
+
+visual:
+  frame_sample_interval_sec: 0.5
+  top_k_frames: 30
+
+  face_weights:
+    emotion: 0.5
+    smiling: 0.2
+    eyestatus: 0.15
+    skinstatus: 0.1
+    headpose: 0.05
+
+  emotion_weights:
+    sadness: 1.2
+    happiness: -0.85
+    neutral: 0.6
+    fear: 1.5
+
+  headpose_weights:
+    pitch: 0.7
+    yaw: 0.8
+  
+  skinstatus_weights:
+    dark_circle: 0.65
+
+  eyestatus_weights:
+    no_glass_eye_close: 0.7
+
+voice:
+  voice_weights:
+    emotion: 0.7
+    voice_features: 0.3
+  
+  emotion_weights:
+    sad: 0.85
+    happy: -0.1
+    neutral: 0.6
+    fearful: 0.85
+    angry: 0.5
+    surprised: 0.2
+    disgust: 0.3
+  
+  normal_ranges:
+    mean_f0: [120, 220]
+    mean_intensity: [50, 70]
+    speech_rate: [50, 70]
+
+  voice_features_weights:
+    mean_f0: 0.4
+    mean_intensity: 0.3
+    speech_rate: 0.3
+
+questions: [
+    {
+        "q": "1. Cuộc sống dạo này có gì mới mẻ không?",
+        "h": "Gợi ý: Ví dụ như một bộ phim bạn mới xem, một món ăn lạ miệng, hay đơn giản là một thay đổi nhỏ trong lịch trình hằng ngày của bạn?"
+    },
+    {
+        "q": "2. Điều gì đang chiếm nhiều tâm trí của bạn nhất?",
+        "h": "Gợi ý: Đó là những lo lắng về dự định sắp tới, một vấn đề trong gia đình, hay chỉ là cảm giác bận rộn nhưng không tên?"
+    },
+    {
+        "q": "3. Một ngày tự do lý tưởng của bạn sẽ như thế nào?",
+        "h": "Gợi ý: Bạn sẽ chọn một mình yên tĩnh đọc sách, ngủ một giấc thật dài, hay đi dạo ở một nơi không ai quen biết?"
+    },
+    {
+        "q": "4. Mức năng lượng của bạn dạo này ra sao?",
+        "h": "Gợi ý: Bạn thấy mình vẫn ổn vào buổi sáng nhưng đuối sức vào buổi chiều, hay lúc nào cũng thấy người nặng nề như vừa chạy bộ xong?"
+    },
+    {
+        "q": "5. Những việc nhỏ hằng ngày bạn thấy thế nào?",
+        "h": "Gợi ý: Những việc như dọn dẹp phòng, trả lời tin nhắn hay đi tắm... bạn thấy chúng vẫn bình thường hay bỗng dưng trở nên 'ngại' và tốn sức hơn trước?"
+    },
+    {
+        "q": "6. Bạn có cảm thấy mình đang phải 'diễn' trước mặt người khác không?",
+        "h": "Gợi ý: Kiểu như ra ngoài thì vẫn cười nói để mọi người không lo lắng, nhưng khi về đến nhà hoặc ở một mình thì cảm thấy hoàn toàn cạn kiệt?"
+    },
+    {
+        "q": "7. Hình ảnh mô tả thế giới nội tâm của bạn hiện tại?",
+        "h": "Gợi ý: Nó giống như một bầu trời đầy sương mù, một căn phòng trống trải, hay một cuộn len đang bị rối mà chưa tìm được đầu dây?"
+    }
+]

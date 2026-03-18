@@ -1,0 +1,15 @@
+numpy==2.2.6
+pandas==2.3.0
+PyYAML==6.0.2
+opencv-python==4.12.0.88
+ultralytics==8.3.189
+torch==2.8.0
+matplotlib==3.10.3
+Pillow==11.2.1
+ffmpeg-python==0.2.0
+mediapipe>=0.10.14
+deepface>=0.0.93
+praat-parselmouth>=0.4.6
+transformers>=4.44.2
+sounddevice>=0.4.7
+tf-keras>=2.15.0
