@@ -6,17 +6,7 @@
 ---
 
 ## Demo Nhanh | Quick Demo
-### Real-time Face Recognition
-> Watch how the system detects and recognizes faces in real-time with anti-spoofing protection.
 
-![Real-time Detection](assets/demo_import_video.mp4)
-
-### User Enrollment Process
-> See the 3-step enrollment process: straight face → left turn → right turn
-
-![Enrollment Demo](assets/demo_webcam.mp4)
-
-<<<<<<< HEAD
 ![Import-mode demo](assets/demo_import_video.gif)
 
 [Open full import-mode video](assets/demo_import_video.mp4)
@@ -35,10 +25,6 @@ The user records directly from the camera and microphone, then the pipeline cont
   </td>
   </tr>
 </table>
-
-> **Note:** The GIF previews should render directly in GitHub README. Use the MP4 links above for the full-resolution videos.
-=======
->>>>>>> 78c92a1fba7549c8832ff0ba286d3e04bd882b64
 
 ---
 
